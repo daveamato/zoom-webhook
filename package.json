@@ -1,0 +1,30 @@
+{
+  "name": "zoom-webhook",
+  "version": "1.0.0",
+  "description": "Zoom Webhook",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --testPathPattern='src/__tests__'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daveamato/zoom-webhook.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/daveamato/zoom-webhook/issues"
+  },
+  "homepage": "https://github.com/daveamato/zoom-webhook#readme",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "nodemailer": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
